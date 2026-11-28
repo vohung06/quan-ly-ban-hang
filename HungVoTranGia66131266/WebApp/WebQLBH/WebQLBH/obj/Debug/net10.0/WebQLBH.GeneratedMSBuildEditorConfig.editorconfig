@@ -59,6 +59,26 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/LoaiSPs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9haVNQc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/LoaiSPs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9haVNQc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/LoaiSPs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9haVNQc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/LoaiSPs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9haVNQc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/LoaiSPs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9haVNQc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/NhomSPs/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhvbVNQc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
@@ -79,12 +99,72 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhvbVNQc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/NhomSP/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhvbVNQXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/NhomSP/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhvbVNQXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/NhomSP/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhvbVNQXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/NhomSP/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhvbVNQXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/NhomSP/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmhvbVNQXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/SanPhams/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/SanPhams/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/SanPhams/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/SanPhams/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/SanPhams/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/_ViewImports.cshtml]

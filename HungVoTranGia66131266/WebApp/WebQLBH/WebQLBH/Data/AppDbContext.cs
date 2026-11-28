@@ -38,8 +38,8 @@ namespace WebQLBH.Data
             var cmd = Database.GetDbConnection().CreateCommand();
             cmd.CommandText = "DonViTinh_Sua";
             cmd.CommandType = System.Data.CommandType.StoredProcedure;
-            cmd.Parameters.Add(new SqlParameter("MaDVT", dvt.MaDVT));
-            cmd.Parameters.Add(new SqlParameter("TenDVT", dvt.TenDVT));
+            cmd.Parameters.Add(new SqlParameter("@MaDVT", dvt.MaDVT));
+            cmd.Parameters.Add(new SqlParameter("@TenDVT", dvt.TenDVT));
             Database.OpenConnection();
             var kq = cmd.ExecuteNonQuery();
             Database.CloseConnection();
@@ -59,7 +59,7 @@ namespace WebQLBH.Data
 
 
         //2. Lập trình các hàm thao tác trên bảng NhomSP
-        public DbSet<NhomSP> NhomSPs {  get; set; }
+        public DbSet<NhomSP> NhomSPs { get; set; }
         public List<NhomSP> NhomSP_DS()
         {
             return NhomSPs.FromSqlRaw("EXEC NhomSP_DS").ToList();
@@ -88,8 +88,8 @@ namespace WebQLBH.Data
             var cmd = Database.GetDbConnection().CreateCommand();
             cmd.CommandText = "NhomSP_Sua";
             cmd.CommandType = System.Data.CommandType.StoredProcedure;
-            cmd.Parameters.Add(new SqlParameter("MaNSP", nsp.MaNSP));
-            cmd.Parameters.Add(new SqlParameter("TenNSP", nsp.TenNSP));
+            cmd.Parameters.Add(new SqlParameter("@MaNSP", nsp.MaNSP));
+            cmd.Parameters.Add(new SqlParameter("@TenNSP", nsp.TenNSP));
             Database.OpenConnection();
             var kq = cmd.ExecuteNonQuery();
             Database.CloseConnection();
@@ -105,6 +105,173 @@ namespace WebQLBH.Data
             var kq = cmd.ExecuteNonQuery();
             Database.CloseConnection();
             return kq;
+        }
+
+        //3. Lập trình các hàm thao tác trên bảng LoaiSP
+        public DbSet<LoaiSP> LoaiSPs { get; set; }
+        public List<LoaiSP> LoaiSP_DS()
+        {
+            return LoaiSPs.FromSqlRaw("EXEC LoaiSP_DS").ToList();
+        }
+        public LoaiSP? LoaiSP_CT(byte MaLSP)
+        {
+            var p = new[]
+            {
+                new SqlParameter("@MaLSP", MaLSP)
+            };
+            return LoaiSPs.FromSqlRaw("EXEC LoaiSP_CT @MaLSP", p).ToList().FirstOrDefault();
+        }
+        public int LoaiSP_Them(LoaiSP lsp)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "LoaiSP_Them";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@TenLSP", lsp.TenLSP));
+            cmd.Parameters.Add(new SqlParameter("@MaNSP", lsp.MaNSP));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+        public int LoaiSP_Sua(LoaiSP lsp)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "LoaiSP_Sua";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@MaLSP", lsp.MaLSP));
+            cmd.Parameters.Add(new SqlParameter("@TenLSP", lsp.TenLSP));
+            cmd.Parameters.Add(new SqlParameter("@MaNSP", lsp.MaNSP));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+        public int LoaiSP_Xoa(short MaLSP)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "LoaiSP_Xoa";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@MaLSP", MaLSP));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+
+
+        //4. Lập trình các hàm thao tác trên bảng SanPham
+        public DbSet<SanPham> SanPhams { get; set; }
+        public List<SanPham> SanPham_DS()
+        {
+            return SanPhams.FromSqlRaw("EXEC SanPham_DS").ToList();
+        }
+        public SanPham? SanPham_CT(string MaSP)
+        {
+            var p = new[]
+            {
+                new SqlParameter("@MaSP", MaSP)
+            };
+            return SanPhams.FromSqlRaw("EXEC SanPham_CT @MaSP", p).ToList().FirstOrDefault();
+        }
+        public int SanPham_Them(SanPham sp)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "SanPham_Them";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@TenSP", sp.TenSP));
+            cmd.Parameters.Add(new SqlParameter("@DonGia", sp.DonGia));
+            cmd.Parameters.Add(new SqlParameter("@AnhSP", sp.AnhSP));
+            cmd.Parameters.Add(new SqlParameter("@MoTaTT", sp.MoTaTT));
+            cmd.Parameters.Add(new SqlParameter("@ThongTinCT", sp.ThongTinCT));
+            cmd.Parameters.Add(new SqlParameter("@MaLSP", sp.MaLSP));
+            cmd.Parameters.Add(new SqlParameter("@MaDVT", sp.MaDVT));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+        public int SanPham_Sua(SanPham sp)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "SanPham_Sua";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@MaSP", sp.MaSP));
+            cmd.Parameters.Add(new SqlParameter("@TenSP", sp.TenSP));
+            cmd.Parameters.Add(new SqlParameter("@DonGia", sp.DonGia));
+            cmd.Parameters.Add(new SqlParameter("@AnhSP", sp.AnhSP));
+            cmd.Parameters.Add(new SqlParameter("@MoTaTT", sp.MoTaTT));
+            cmd.Parameters.Add(new SqlParameter("@ThongTinCT", sp.ThongTinCT));
+            cmd.Parameters.Add(new SqlParameter("@MaLSP", sp.MaLSP));
+            cmd.Parameters.Add(new SqlParameter("@MaDVT", sp.MaDVT)); ;
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+        public int SanPham_Xoa(string MaSP)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "SanPham_Xoa";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@MaSP", MaSP));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+
+        //5. Lập trình các hàm thao tác trên bảng Tinh
+        public DbSet<Tinh> Tinhs { get; set; }
+        public List<Tinh> Tinh_DS()
+        {
+            return Tinhs.FromSqlRaw("EXEC Tinh_DS").ToList();
+        }
+        public Tinh? Tinh_CT(byte MaTinh)
+        {
+            var p = new[]
+            {
+                new SqlParameter("@MaTinh", MaTinh)
+            };
+            return Tinhs.FromSqlRaw("EXEC Tinh_CT @MaTinh", p).ToList().FirstOrDefault();
+        }
+        public int Tinh_Them(Tinh t)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "Tinh_Them";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@TenTinh", t.TenTinh));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+        public int Tinh_Sua(Tinh t)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "Tinh_Sua";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@MaTinh", t.MaTinh));
+            cmd.Parameters.Add(new SqlParameter("@TenTinh", t.TenTinh));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+        public int Tinh_Xoa(byte MaTinh)
+        {
+            var cmd = Database.GetDbConnection().CreateCommand();
+            cmd.CommandText = "Tinh_Xoa";
+            cmd.CommandType = System.Data.CommandType.StoredProcedure;
+            cmd.Parameters.Add(new SqlParameter("@MaTinh", MaTinh));
+            Database.OpenConnection();
+            var kq = cmd.ExecuteNonQuery();
+            Database.CloseConnection();
+            return kq;
+        }
+
+        internal object? DonViTinh_CT(string maSP)
+        {
+            throw new NotImplementedException();
         }
     }
 }

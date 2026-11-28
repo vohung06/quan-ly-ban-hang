@@ -49,7 +49,7 @@ public class DonViTinhsController : Controller
     // POST: DONVITINHS/Edit/5
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Edit(string id, [Bind("MaDVT,TenDVT")] DonViTinh dvt)
+    public async Task<IActionResult> Edit(byte madvt, [Bind("MaDVT,TenDVT")] DonViTinh dvt)
     {
         _context.DonViTinh_Sua(dvt);
         return RedirectToAction(nameof(Index));
