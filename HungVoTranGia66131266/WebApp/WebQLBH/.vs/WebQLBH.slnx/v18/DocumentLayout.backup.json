@@ -3,20 +3,44 @@
   "WorkspaceRootPath": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\views\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\views\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\controllers\\loaispscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\controllers\\loaispscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\controllers\\donvitinhscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\controllers\\donvitinhscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\models\\loaisp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -31,20 +55,12 @@
       "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\loaisps\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\controllers\\loaispscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\controllers\\loaispscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\views\\loaisps\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\views\\loaisps\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\controllers\\nhomspscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\controllers\\nhomspscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\controllers\\donvitinhscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|solutionrelative:webqlbh\\controllers\\donvitinhscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F744D4BD-24BB-B131-EDF3-5460107E7292}|WebQLBH\\WebQLBH.csproj|d:\\hoctap\\project_github\\quan-ly-ban-hang\\hungvotrangia66131266\\webapp\\webqlbh\\webqlbh\\models\\donvitinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -95,51 +111,103 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebQLBH\\Views\\SanPhams\\Index.cshtml",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Index.cshtml",
-              "RelativeToolTip": "WebQLBH\\Views\\SanPhams\\Index.cshtml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAADwAAAA8AAAAAAAAAA==",
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebQLBH\\Views\\SanPhams\\Delete.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Delete.cshtml",
+              "RelativeToolTip": "WebQLBH\\Views\\SanPhams\\Delete.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADoAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T14:43:16.019Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SanPham.cs",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\SanPham.cs",
-              "RelativeDocumentMoniker": "WebQLBH\\Models\\SanPham.cs",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\SanPham.cs",
-              "RelativeToolTip": "WebQLBH\\Models\\SanPham.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T07:50:36.738Z",
+              "WhenOpened": "2026-11-29T03:55:23.541Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebQLBH\\Views\\SanPhams\\Edit.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Edit.cshtml",
+              "RelativeToolTip": "WebQLBH\\Views\\SanPhams\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:53:40.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebQLBH\\Views\\SanPhams\\Create.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Create.cshtml",
+              "RelativeToolTip": "WebQLBH\\Views\\SanPhams\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:49:28.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "SanPhamsController.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\SanPhamsController.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Controllers\\SanPhamsController.cs",
               "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\SanPhamsController.cs",
               "RelativeToolTip": "WebQLBH\\Controllers\\SanPhamsController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwDIAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T09:03:45.176Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
+              "Title": "LoaiSPsController.cs",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\LoaiSPsController.cs",
+              "RelativeDocumentMoniker": "WebQLBH\\Controllers\\LoaiSPsController.cs",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\LoaiSPsController.cs",
+              "RelativeToolTip": "WebQLBH\\Controllers\\LoaiSPsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwDwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:42:54.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DonViTinhsController.cs",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\DonViTinhsController.cs",
+              "RelativeDocumentMoniker": "WebQLBH\\Controllers\\DonViTinhsController.cs",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\DonViTinhsController.cs",
+              "RelativeToolTip": "WebQLBH\\Controllers\\DonViTinhsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwDoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T09:04:00.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebQLBH\\Views\\SanPhams\\Details.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Details.cshtml",
+              "RelativeToolTip": "WebQLBH\\Views\\SanPhams\\Details.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T03:37:20.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Data\\AppDbContext.cs",
               "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Data\\AppDbContext.cs",
               "RelativeToolTip": "WebQLBH\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAJ0AAAAAAAAAAAAwwLEAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAUwHgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-01T15:12:01.113Z",
               "EditorCaption": ""
@@ -147,6 +215,30 @@
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebQLBH\\Views\\SanPhams\\Index.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\SanPhams\\Index.cshtml",
+              "RelativeToolTip": "WebQLBH\\Views\\SanPhams\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T14:43:16.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "WebQLBH\\Models\\SanPham.cs",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\SanPham.cs",
+              "RelativeToolTip": "WebQLBH\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T07:50:36.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\LoaiSPs\\Delete.cshtml",
               "RelativeDocumentMoniker": "WebQLBH\\Views\\LoaiSPs\\Delete.cshtml",
@@ -154,25 +246,11 @@
               "RelativeToolTip": "WebQLBH\\Views\\LoaiSPs\\Delete.cshtml",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T14:09:25.941Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T14:09:25.941Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "LoaiSPsController.cs",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\LoaiSPsController.cs",
-              "RelativeDocumentMoniker": "WebQLBH\\Controllers\\LoaiSPsController.cs",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\LoaiSPsController.cs",
-              "RelativeToolTip": "WebQLBH\\Controllers\\LoaiSPsController.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAUwDwAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T08:42:54.797Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\LoaiSPs\\Index.cshtml",
               "RelativeDocumentMoniker": "WebQLBH\\Views\\LoaiSPs\\Index.cshtml",
@@ -180,12 +258,11 @@
               "RelativeToolTip": "WebQLBH\\Views\\LoaiSPs\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T08:49:50.107Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T08:49:50.107Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "NhomSPsController.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\NhomSPsController.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Controllers\\NhomSPsController.cs",
@@ -193,12 +270,11 @@
               "RelativeToolTip": "WebQLBH\\Controllers\\NhomSPsController.cs",
               "ViewState": "AgIAAC4AAAAAAAAAAAAwwEEAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T09:09:03.697Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-03T09:09:03.697Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\LoaiSPs\\Edit.cshtml",
               "RelativeDocumentMoniker": "WebQLBH\\Views\\LoaiSPs\\Edit.cshtml",
@@ -206,12 +282,11 @@
               "RelativeToolTip": "WebQLBH\\Views\\LoaiSPs\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T14:07:42.576Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T14:07:42.576Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": "LoaiSP.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\LoaiSP.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Models\\LoaiSP.cs",
@@ -219,25 +294,11 @@
               "RelativeToolTip": "WebQLBH\\Models\\LoaiSP.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T08:28:22.771Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T08:28:22.771Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "DonViTinhsController.cs",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\DonViTinhsController.cs",
-              "RelativeDocumentMoniker": "WebQLBH\\Controllers\\DonViTinhsController.cs",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\DonViTinhsController.cs",
-              "RelativeToolTip": "WebQLBH\\Controllers\\DonViTinhsController.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAowDoAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T09:04:00.138Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "DonViTinh.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\DonViTinh.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Models\\DonViTinh.cs",
@@ -245,12 +306,11 @@
               "RelativeToolTip": "WebQLBH\\Models\\DonViTinh.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-01T15:17:40.414Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-01T15:17:40.414Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\LoaiSPs\\Details.cshtml",
               "RelativeDocumentMoniker": "WebQLBH\\Views\\LoaiSPs\\Details.cshtml",
@@ -258,12 +318,11 @@
               "RelativeToolTip": "WebQLBH\\Views\\LoaiSPs\\Details.cshtml",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T13:45:18.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T13:45:18.224Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\LoaiSPs\\Create.cshtml",
               "RelativeDocumentMoniker": "WebQLBH\\Views\\LoaiSPs\\Create.cshtml",
@@ -271,12 +330,11 @@
               "RelativeToolTip": "WebQLBH\\Views\\LoaiSPs\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-28T13:51:18.222Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T13:51:18.222Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "TinhsController.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Controllers\\TinhsController.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Controllers\\TinhsController.cs",
@@ -284,12 +342,11 @@
               "RelativeToolTip": "WebQLBH\\Controllers\\TinhsController.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T09:53:12.619Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T09:53:12.619Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 20,
               "Title": "NhomSP.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\NhomSP.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Models\\NhomSP.cs",
@@ -301,7 +358,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 19,
               "Title": "Tinh.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\Tinh.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Models\\Tinh.cs",
@@ -313,7 +370,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 21,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Views\\NhomSPs\\Index.cshtml",
               "RelativeDocumentMoniker": "WebQLBH\\Views\\NhomSPs\\Index.cshtml",
@@ -325,7 +382,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 22,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Models\\ErrorViewModel.cs",
@@ -337,7 +394,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 23,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\quan-ly-ban-hang\\HungVoTranGia66131266\\WebApp\\WebQLBH\\WebQLBH\\Program.cs",
               "RelativeDocumentMoniker": "WebQLBH\\Program.cs",

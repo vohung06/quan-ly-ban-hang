@@ -118,7 +118,7 @@ namespace WebQLBH.Data
             }
             return dsLoaiSP;
         }
-        public LoaiSP LoaiSP_CT(short MaLSP)
+        public LoaiSP? LoaiSP_CT(short MaLSP)
         {
             var p = new[]
             {

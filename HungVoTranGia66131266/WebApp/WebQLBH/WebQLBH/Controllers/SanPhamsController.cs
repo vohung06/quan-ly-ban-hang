@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using WebQLBH.Models;
 using WebQLBH.Data;
+using Microsoft.AspNetCore.Mvc.Rendering;
 
 public class SanPhamsController : Controller
 {
@@ -28,6 +29,8 @@ public class SanPhamsController : Controller
     // GET: SANPHAMS/Create
     public IActionResult Create()
     {
+        ViewBag.LoaiSPs = new SelectList(_context.LoaiSP_DS(), "MaLSP", "TenLSP");
+        ViewBag.DonViTinhs = new SelectList(_context.DonViTinh_DS(), "MaDVT", "TenDVT");
         return View();
     }
 
@@ -41,9 +44,11 @@ public class SanPhamsController : Controller
     }
 
     // GET: SANPHAMS/Edit/5
-    public async Task<IActionResult> Edit(SanPham sp)
+    public async Task<IActionResult> Edit(string MaSP)
     {
-        return View(_context.SanPham_CT(sp.MaSP));
+        ViewBag.LoaiSPs = new SelectList(_context.LoaiSP_DS(), "MaLSP", "TenLSP");
+        ViewBag.DonViTinhs = new SelectList(_context.DonViTinh_DS(), "MaDVT", "TenDVT");
+        return View(_context.SanPham_CT(MaSP));
     }
 
     // POST: SANPHAMS/Edit/5
