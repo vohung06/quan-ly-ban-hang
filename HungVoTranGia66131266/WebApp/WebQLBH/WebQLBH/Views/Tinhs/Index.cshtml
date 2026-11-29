@@ -13,6 +13,9 @@
     <thead>
         <tr>
             <th>
+                @Html.DisplayNameFor(model => model.MaTinh)
+            </th>
+            <th>
                 @Html.DisplayNameFor(model => model.TenTinh)
             </th>
             <th></th>
@@ -22,12 +25,15 @@
 @foreach (var item in Model) {
         <tr>
             <td>
+                @Html.DisplayFor(model => item.MaTinh)
+            </td>
+            <td>
                 @Html.DisplayFor(model => item.TenTinh)
             </td>
             <td>
-                <a asp-action="Edit" asp-route-id="@item.MaTinh">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.MaTinh">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.MaTinh">Delete</a>
+                @Html.ActionLink("Edit", "Edit", new { MaTinh = @item.MaTinh}) |
+                @Html.ActionLink("Details", "Details", new {MaTinh = @item.MaTinh}) |
+                @Html.ActionLink("Delete", "Delete", new {MaTinh = @item.MaTinh})     
             </td>
         </tr>
 }

@@ -16,25 +16,13 @@ public class TinhsController : Controller
     // GET: TINHS
     public async Task<IActionResult> Index()    
     {
-        return View(await _context.Tinhs.ToListAsync());
+        return View(_context.Tinh_DS());
     }
 
     // GET: TINHS/Details/5
-    public async Task<IActionResult> Details(byte? matinh)
+    public async Task<IActionResult> Details(Tinh t)
     {
-        if (matinh == null)
-        {
-            return NotFound();
-        }
-
-        var tinh = await _context.Tinhs
-            .FirstOrDefaultAsync(m => m.MaTinh == matinh);
-        if (tinh == null)
-        {
-            return NotFound();
-        }
-
-        return View(tinh);
+        return View(_context.Tinh_CT(t.MaTinh));
     }
 
     // GET: TINHS/Create
@@ -44,102 +32,41 @@ public class TinhsController : Controller
     }
 
     // POST: TINHS/Create
-    // To protect from overposting attacks, enable the specific properties you want to bind to.
-    // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Create([Bind("MaTinh,TenTinh")] Tinh tinh)
+    public IActionResult Create([Bind("MaTinh,TenTinh")] Tinh t)
     {
-        if (ModelState.IsValid)
-        {
-            _context.Add(tinh);
-            await _context.SaveChangesAsync();
-            return RedirectToAction(nameof(Index));
-        }
-        return View(tinh);
+        _context.Tinh_Them(t);
+        return RedirectToAction(nameof(Index));
     }
 
     // GET: TINHS/Edit/5
-    public async Task<IActionResult> Edit(byte? matinh)
+    public async Task<IActionResult> Edit(Tinh t)
     {
-        if (matinh == null)
-        {
-            return NotFound();
-        }
-
-        var tinh = await _context.Tinhs.FindAsync(matinh);
-        if (tinh == null)
-        {
-            return NotFound();
-        }
-        return View(tinh);
+        return View(_context.Tinh_CT(t.MaTinh));
     }
 
     // POST: TINHS/Edit/5
-    // To protect from overposting attacks, enable the specific properties you want to bind to.
-    // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
     [HttpPost]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> Edit(byte? matinh, [Bind("MaTinh,TenTinh")] Tinh tinh)
+    public async Task<IActionResult> Edit(byte matinh, [Bind("MaTinh,TenTinh")] Tinh t)
     {
-        if (matinh != tinh.MaTinh)
-        {
-            return NotFound();
-        }
-
-        if (ModelState.IsValid)
-        {
-            try
-            {
-                _context.Update(tinh);
-                await _context.SaveChangesAsync();
-            }
-            catch (DbUpdateConcurrencyException)
-            {
-                if (!TinhExists(tinh.MaTinh))
-                {
-                    return NotFound();
-                }
-                else
-                {
-                    throw;
-                }
-            }
-            return RedirectToAction(nameof(Index));
-        }
-        return View(tinh);
+        _context.Tinh_Sua(t);
+        return RedirectToAction(nameof(Index));
     }
 
     // GET: TINHS/Delete/5
-    public async Task<IActionResult> Delete(byte? matinh)
+    public async Task<IActionResult> Delete(Tinh t)
     {
-        if (matinh == null)
-        {
-            return NotFound();
-        }
-
-        var tinh = await _context.Tinhs
-            .FirstOrDefaultAsync(m => m.MaTinh == matinh);
-        if (tinh == null)
-        {
-            return NotFound();
-        }
-
-        return View(tinh);
+        return View(_context.Tinh_CT(t.MaTinh));
     }
 
     // POST: TINHS/Delete/5
     [HttpPost, ActionName("Delete")]
     [ValidateAntiForgeryToken]
-    public async Task<IActionResult> DeleteConfirmed(byte? matinh)
+    public async Task<IActionResult> DeleteConfirmed(Tinh t)
     {
-        var tinh = await _context.Tinhs.FindAsync(matinh);
-        if (tinh != null)
-        {
-            _context.Tinhs.Remove(tinh);
-        }
-
-        await _context.SaveChangesAsync();
+        _context.Tinh_Xoa(t.MaTinh);
         return RedirectToAction(nameof(Index));
     }
 

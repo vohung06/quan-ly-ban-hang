@@ -127,24 +127,24 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Create.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxDcmVhdGUuY3NodG1s
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinhs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Delete.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxEZWxldGUuY3NodG1s
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinhs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaHNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Details.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxEZXRhaWxzLmNzaHRtbA==
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinhs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaHNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Edit.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxFZGl0LmNzaHRtbA==
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinhs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaHNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinh/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaFxJbmRleC5jc2h0bWw=
+[D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/Tinhs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGluaHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/HocTap/Project_GitHub/quan-ly-ban-hang/HungVoTranGia66131266/WebApp/WebQLBH/WebQLBH/Views/_ViewImports.cshtml]
