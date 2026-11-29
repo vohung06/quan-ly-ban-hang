@@ -111,15 +111,22 @@ namespace WebQLBH.Data
         public DbSet<LoaiSP> LoaiSPs { get; set; }
         public List<LoaiSP> LoaiSP_DS()
         {
-            return LoaiSPs.FromSqlRaw("EXEC LoaiSP_DS").ToList();
+            var dsLoaiSP = LoaiSPs.FromSqlRaw("EXEC LoaiSP_DS").ToList();
+            foreach (var item in dsLoaiSP)
+            {
+                item.NhomSP = NhomSP_CT(item.MaNSP);
+            }
+            return dsLoaiSP;
         }
-        public LoaiSP? LoaiSP_CT(byte MaLSP)
+        public LoaiSP LoaiSP_CT(short MaLSP)
         {
             var p = new[]
             {
                 new SqlParameter("@MaLSP", MaLSP)
             };
-            return LoaiSPs.FromSqlRaw("EXEC LoaiSP_CT @MaLSP", p).ToList().FirstOrDefault();
+            var loaiSP = LoaiSPs.FromSqlRaw("EXEC LoaiSP_CT @MaLSP", p).ToList().FirstOrDefault();
+            loaiSP.NhomSP = NhomSP_CT(loaiSP.MaNSP);
+            return loaiSP;
         }
         public int LoaiSP_Them(LoaiSP lsp)
         {
@@ -163,7 +170,13 @@ namespace WebQLBH.Data
         public DbSet<SanPham> SanPhams { get; set; }
         public List<SanPham> SanPham_DS()
         {
-            return SanPhams.FromSqlRaw("EXEC SanPham_DS").ToList();
+            var dsSanPham = SanPhams.FromSqlRaw("EXEC SanPham_DS").ToList();
+            foreach (var item in dsSanPham)
+            {
+                item.LoaiSP = LoaiSP_CT(item.MaLSP);
+                item.DonViTinh = DonViTinh_CT(item.MaDVT);
+            }
+            return dsSanPham;
         }
         public SanPham? SanPham_CT(string MaSP)
         {
@@ -171,7 +184,10 @@ namespace WebQLBH.Data
             {
                 new SqlParameter("@MaSP", MaSP)
             };
-            return SanPhams.FromSqlRaw("EXEC SanPham_CT @MaSP", p).ToList().FirstOrDefault();
+            var sanPham = SanPhams.FromSqlRaw("EXEC SanPham_CT @MaSP", p).ToList().FirstOrDefault();
+            sanPham.LoaiSP = LoaiSP_CT(sanPham.MaLSP);
+            sanPham.DonViTinh = DonViTinh_CT(sanPham.MaDVT);
+            return sanPham;
         }
         public int SanPham_Them(SanPham sp)
         {

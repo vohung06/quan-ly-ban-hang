@@ -10,18 +10,24 @@
     <h4>LoaiSP</h4>
     <hr />
     <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.MaLSP)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.MaLSP)
+        </dd>
         <dt class = "col-sm-2">
             @Html.DisplayNameFor(model => model.TenLSP)
         </dt>
         <dd class = "col-sm-10">
             @Html.DisplayFor(model => model.TenLSP)
         </dd>
-    </dl>
+    
         <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.MaNSP)
+            @Html.DisplayNameFor(model => model.NhomSP.TenNSP)
         </dt>
         <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.MaNSP)
+            @Html.DisplayFor(model => model.NhomSP.TenNSP)
         </dd>
     </dl>
 </div>

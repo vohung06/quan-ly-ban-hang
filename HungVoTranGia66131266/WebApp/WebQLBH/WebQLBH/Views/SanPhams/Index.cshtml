@@ -28,10 +28,10 @@
                 @Html.DisplayNameFor(model => model.ThongTinCT)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.MaLSP)
+                @Html.DisplayNameFor(model => model.LoaiSP.TenLSP)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.MaDVT)
+                @Html.DisplayNameFor(model => model.DonViTinh.TenDVT)
             </th>
             <th></th>
         </tr>
@@ -55,10 +55,10 @@
                 @Html.DisplayFor(model => item.ThongTinCT)
             </td>
             <td>
-                @Html.DisplayFor(model => item.MaLSP)
+                @Html.DisplayFor(model => item.LoaiSP.TenLSP)
             </td>
             <td>
-                @Html.DisplayFor(model => item.MaDVT)
+                @Html.DisplayFor(model => item.DonViTinh.TenDVT)
             </td>
             <td>
                 @Html.ActionLink("Edit", "Edit", new { MaSP = @item.MaSP}) |

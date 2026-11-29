@@ -13,10 +13,13 @@
     <thead>
         <tr>
             <th>
+                @Html.DisplayNameFor(model => model.MaLSP)
+            </th>
+            <th>
                 @Html.DisplayNameFor(model => model.TenLSP)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.MaNSP)
+                @Html.DisplayNameFor(model => model.NhomSP.TenNSP)
             </th>
             <th></th>
         </tr>
@@ -25,10 +28,13 @@
 @foreach (var item in Model) {
         <tr>
             <td>
+                @Html.DisplayFor(model => item.MaLSP)
+            </td>
+            <td>
                 @Html.DisplayFor(model => item.TenLSP)
             </td>
             <td>
-                @Html.DisplayFor(model => item.MaNSP)
+                @Html.DisplayFor(model => item.NhomSP.TenNSP)
             </td>
             <td>
                     @Html.ActionLink("Edit", "Edit", new { MaLSP = @item.MaLSP }) |

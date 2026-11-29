@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using WebQLBH.Models;
 using WebQLBH.Data;
+using Microsoft.AspNetCore.Mvc.Rendering;
 
 public class LoaiSPsController : Controller
 {
@@ -13,25 +14,26 @@ public class LoaiSPsController : Controller
         _context = context;
     }
 
-    // GET: NHOMSPS
+    // GET: LOAISPS
     public async Task<IActionResult> Index()
     {
         return View(_context.LoaiSP_DS());
     }
 
-    // GET: NHOMSPS/Details/5
+    // GET: LOAISPS/Details/5
     public async Task<IActionResult> Details(LoaiSP lsp)
     {
-        return View(_context.LoaiSP_CT((byte)lsp.MaLSP));
+        return View(_context.LoaiSP_CT(lsp.MaLSP));
     }
 
-    // GET: NHOMSPS/Create
+    // GET: LOAISPS/Create
     public IActionResult Create()
     {
+        ViewBag.NhomSPs = new SelectList(_context.NhomSP_DS(), "MaNSP", "TenNSP");
         return View();
     }
 
-    // POST: NHOMSPS/Create
+    // POST: LOAISPS/Create
     [HttpPost]
     [ValidateAntiForgeryToken]
     public IActionResult Create([Bind("MaLSP,TenLSP, MaNSP")] LoaiSP lsp)
@@ -40,13 +42,14 @@ public class LoaiSPsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // GET: NHOMSPS/Edit/5
-    public async Task<IActionResult> Edit(LoaiSP lsp)
+    // GET: LOAISPS/Edit/5
+    public async Task<IActionResult> Edit(short MaLSP)
     {
-        return View(_context.LoaiSP_CT((byte)lsp.MaLSP));
+        ViewBag.NhomSPs = new SelectList(_context.NhomSP_DS(), "MaNSP", "TenNSP");
+        return View(_context.LoaiSP_CT(MaLSP));
     }
 
-    // POST: NHOMSPS/Edit/5
+    // POST: LOAISPS/Edit/5
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit(short malsp, [Bind("MaLSP,TenLSP, MaNSP")] LoaiSP lsp)
@@ -55,13 +58,13 @@ public class LoaiSPsController : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    // GET: NHOMSPS/Delete/5
+    // GET: LOAISPS/Delete/5
     public async Task<IActionResult> Delete(LoaiSP lsp)
     {
-        return View(_context.LoaiSP_CT((byte)lsp.MaLSP));
+        return View(_context.LoaiSP_CT(lsp.MaLSP));
     }
 
-    // POST: NHOMSPS/Delete/5
+    // POST: LOAISPS/Delete/5
     [HttpPost, ActionName("Delete")]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> DeleteConfirmed(LoaiSP lsp)
